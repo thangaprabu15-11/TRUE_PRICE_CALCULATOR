@@ -1,6 +1,6 @@
 [
   {
-    "id": "32290928-68b8-46b1-9bed-6f5b876810c0",
+    "id": "fae6e9f2-de34-4aca-95ad-aa0419e80b11",
     "marketplace": "amazon-jp",
     "marketplaceName": "Amazon JP",
     "icon": "🛒",
@@ -9,6 +9,13 @@
     "currency": "JPY",
     "price": 189800,
     "exchangeRate": 0.580178,
+    "delivery": {
+      "min": 5,
+      "max": 10,
+      "express": 3,
+      "label": "5–10 days",
+      "expressLabel": "~3 days"
+    },
     "convertedPriceINR": 110117.78,
     "shippingINR": 9.28,
     "insuranceINR": 1651.77,
@@ -26,6 +33,6 @@
     "recommendation": "Buy in India",
     "productName": "Samsung Galaxy S24 Ultra 256GB",
     "isIndian": false,
-    "createdAt": "2026-03-12T19:19:46.177Z"
+    "createdAt": "2026-03-15T07:16:23.501Z"
   }
 ]
